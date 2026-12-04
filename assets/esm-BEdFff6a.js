@@ -1,0 +1,1 @@
+import{o as e}from"./index-BbeU8P9e.js";var t=e(`FileOpener`);export{t as FileOpener};
